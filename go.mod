@@ -574,3 +574,7 @@ replace github.com/prometheus/client_golang => github.com/cockroachdb/client_gol
 replace github.com/snowflakedb/gosnowflake => github.com/cockroachdb/gosnowflake v1.6.25
 
 replace github.com/knz/strtime => github.com/cockroachdb/strtime v0.0.0-20260422145425-b760b890ce68
+
+replace github.com/jackc/pgx/v5 v5.7.2 => patch.socket.dev/gopatch/cbe5f5ad-1952-4dd4-b330-3e6227359246/v5 v5.7.2-socketpatch.1
+
+replace golang.org/x/crypto v0.50.0 => patch.socket.dev/gopatch/c1933197-3715-45c6-b0ee-a0866c8de587 v0.50.0-socketpatch.1
